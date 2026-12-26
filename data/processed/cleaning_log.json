@@ -1,0 +1,66 @@
+{
+  "raw_input_file": "data/raw/nfhs5_raw.csv",
+  "raw_input_sha256": "B6C7495304C78E8EDA6A66702C98EE4916A607B98E5426C601D1F4AA2EDD39E7",
+  "clean_output_file": "data/processed/nfhs5_clean.csv",
+  "clean_output_sha256": "5BFF60D32D2ACBE308959D44F420B0DEACEE85F7916040C468F7763FB20B55A0",
+  "flags_output_file": "data/processed/nfhs5_reliability_flags.csv",
+  "flags_output_sha256": "4615160A63811748A26F2697AA346F3766E40F3E1C2B19A938FB34D8C705C6F5",
+  "rows_in": 707,
+  "rows_out": 707,
+  "indicator_columns": 107,
+  "total_output_columns": 122,
+  "transformations": [
+    "Preserved original raw file untouched in data/raw/nfhs5_raw.csv.",
+    "Renamed unnamed index column to source_row_id for 1-to-1 audit traceability.",
+    "Trimmed/collapsed whitespace on 705 district names and 1 state_ut values (e.g., ' Lakshadweep ' -> 'Lakshadweep').",
+    "Corrected state_ut spelling typo 'Maharastra' -> 'Maharashtra' across 36 district records.",
+    "Added geographic 'region' classification (7 regions covering all 36 States/UTs).",
+    "Parsed 4,132 '*' tokens (<25 unweighted cases) to NULL/blank numeric and logged in nfhs5_reliability_flags.csv.",
+    "Parsed 5,067 '(value)' tokens (25-49 unweighted cases) to numeric values and logged uncertainty flag in nfhs5_reliability_flags.csv.",
+    "Flagged 1 identical metric-vector duplicate row(s) with is_duplicate_metric_anomaly = 1 (row 405: Chandel, Mizoram duplicates row 393: Chandel, Manipur) WITHOUT silent deletion.",
+    "Engineered derived fields: literacy_band, csection_private_public_gap_pp, anc_early_to_4plus_drop_pp, inst_to_postnatal_drop_pp, data_completeness_pct, priority_need_index (0-100 composite of 6 core indicators), and priority_tier."
+  ],
+  "priority_need_index_formula": {
+    "description": "Unweighted mean of min-max normalized (0-100) core indicators; higher = greater healthcare need. Computed when >=5 of 6 indicators are available.",
+    "components": {
+      "child_anaemia": {
+        "direction": "direct (norm)",
+        "min": 24.9,
+        "max": 95.5
+      },
+      "women_anaemia_all": {
+        "direction": "direct (norm)",
+        "min": 14.9,
+        "max": 93.5
+      },
+      "child_stunting": {
+        "direction": "direct (norm)",
+        "min": 13.2,
+        "max": 60.6
+      },
+      "institutional_births": {
+        "direction": "inverted (100-norm)",
+        "min": 21.4,
+        "max": 100.0
+      },
+      "four_or_more_antenatal_visits": {
+        "direction": "inverted (100-norm)",
+        "min": 4.4,
+        "max": 98.7
+      },
+      "children_fully_vaccinated": {
+        "direction": "inverted (100-norm)",
+        "min": 38.3,
+        "max": 100.0
+      }
+    }
+  },
+  "flagged_duplicate_rows": [
+    {
+      "source_row_id": 405,
+      "state_ut": "Mizoram",
+      "district": "Chandel"
+    }
+  ],
+  "reliability_flag_rows_written": 9199
+}

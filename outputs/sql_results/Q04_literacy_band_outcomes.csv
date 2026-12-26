@@ -1,0 +1,5 @@
+literacy_band,district_count,avg_women_literacy,avg_institutional_births,avg_anc_4plus,avg_child_marriage,avg_teenage_pregnancy,avg_child_stunting,avg_child_anaemia,avg_women_anaemia,avg_menstrual_hygiene,avg_priority_need_index
+Low (<60%),96,53.06,81.77,50.2,33.71,8.65,41.93,73.04,61.89,64.46,50.54
+Moderate (60-74.9%),253,68.73,88.41,54.6,23.67,6.52,35.44,69.55,58.23,73.58,44.35
+High (75-84.9%),210,79.76,90.31,64.97,17.53,6.13,31.52,65.02,55.96,81.14,38.23
+Very High (85%+),147,90.07,91.54,70.96,10.59,4.09,27.52,56.0,48.32,91.27,31.3

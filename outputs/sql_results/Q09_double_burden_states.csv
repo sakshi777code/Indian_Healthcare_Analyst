@@ -1,0 +1,37 @@
+state_ut,region,district_count,avg_child_stunting,avg_child_anaemia,avg_women_underweight,avg_women_overweight,avg_women_high_bp,avg_men_high_bp,avg_women_high_sugar,avg_men_high_sugar,burden_profile
+Chandigarh,North,1,25.3,54.6,13.0,44.0,25.0,30.6,19.0,16.6,NCD / Overweight Transition
+Puducherry,South,4,28.93,52.1,8.88,42.05,27.18,31.63,22.65,24.27,NCD / Overweight Transition
+NCT of Delhi,North,11,30.72,69.16,10.11,41.41,24.19,32.97,12.1,14.05,High Double Burden
+Punjab,North,22,25.39,69.7,12.95,40.26,30.88,37.26,14.84,14.23,NCD / Overweight Transition
+Tamil Nadu,South,32,25.32,57.44,13.06,39.36,24.61,29.91,20.59,22.32,NCD / Overweight Transition
+Andaman & Nicobar Islands,Islands,3,23.23,37.17,8.93,38.0,28.6,35.37,16.07,17.27,NCD / Overweight Transition
+Kerala,South,14,23.28,38.29,10.47,37.57,31.52,33.09,24.73,26.89,NCD / Overweight Transition
+Goa,West,2,26.25,52.6,13.8,35.9,27.5,26.65,20.85,24.05,NCD / Overweight Transition
+Andhra Pradesh,South,13,30.38,63.48,15.12,35.47,25.07,28.58,19.24,21.43,High Double Burden
+Sikkim,Northeast,4,24.9,56.72,4.67,35.4,36.08,44.15,11.53,15.75,NCD / Overweight Transition
+Lakshadweep,Islands,1,32.0,43.1,8.0,33.5,24.8,24.7,19.5,20.7,High Double Burden
+Haryana,North,22,26.55,69.62,15.16,32.84,21.16,24.97,12.03,13.79,NCD / Overweight Transition
+Manipur,Northeast,9,24.62,41.98,6.71,30.52,21.86,30.57,12.53,14.89,NCD / Overweight Transition
+Dadra and Nagar Haveli & Daman and Diu,West,3,35.43,73.37,21.9,30.17,16.6,17.03,14.5,17.13,High Double Burden
+Himachal Pradesh,North,12,31.55,59.95,13.53,29.8,21.03,23.79,12.72,13.86,High Double Burden
+Karnataka,South,30,34.58,64.55,17.74,29.39,24.94,26.88,13.54,15.45,High Double Burden
+Ladakh,North,2,30.4,91.7,4.4,28.25,15.75,17.4,6.7,8.3,High Double Burden
+Jammu & Kashmir,North,20,26.15,73.2,5.19,28.19,19.62,18.39,8.36,7.78,NCD / Overweight Transition
+Telangana,South,31,33.18,70.2,20.05,27.21,25.78,30.9,14.12,17.58,High Double Burden
+Uttarakhand,Central,13,27.29,56.48,13.45,25.23,21.82,31.54,9.7,13.2,NCD / Overweight Transition
+Arunachal Pradesh,Northeast,20,26.75,56.63,4.81,24.04,24.97,33.42,8.32,11.65,Mixed / Lower Burden
+Mizoram,Northeast,7,28.61,46.54,5.54,22.73,15.54,22.36,13.54,14.96,Mixed / Lower Burden
+West Bengal,East,20,33.18,69.78,16.04,21.64,20.49,20.59,17.01,21.09,High Double Burden
+Odisha,East,30,31.65,64.66,21.86,21.19,22.01,25.06,13.54,16.64,High Double Burden
+Gujarat,West,33,38.66,79.84,26.01,20.99,20.18,20.08,15.08,16.35,High Double Burden
+Uttar Pradesh,Central,75,39.63,66.41,19.09,20.83,18.33,21.62,9.67,11.6,High Double Burden
+Maharashtra,West,36,35.11,70.34,21.71,20.45,22.83,23.66,11.81,13.19,High Double Burden
+Tripura,Northeast,8,32.96,65.85,17.21,20.16,19.99,21.6,17.43,19.52,High Double Burden
+Madhya Pradesh,Central,51,35.37,71.67,23.5,16.03,20.53,22.81,9.97,12.46,Undernutrition Dominant
+Bihar,East,38,42.59,70.08,25.88,15.26,15.44,17.88,12.47,16.0,Undernutrition Dominant
+Assam,Northeast,33,35.7,69.82,17.15,15.04,19.3,21.33,12.12,15.37,Undernutrition Dominant
+Nagaland,Northeast,11,33.16,42.98,11.03,12.92,22.67,30.11,9.17,12.77,Undernutrition Dominant
+Chhattisgarh,Central,27,35.67,69.0,24.99,12.35,23.06,27.15,8.81,10.51,Undernutrition Dominant
+Rajasthan,North,33,31.74,72.2,20.17,11.99,15.19,17.88,7.07,9.03,Undernutrition Dominant
+Meghalaya,Northeast,11,42.98,41.95,11.0,10.65,17.39,20.47,9.4,13.4,Undernutrition Dominant
+Jharkhand,East,24,40.19,68.22,26.93,10.6,17.24,21.99,10.19,14.19,Undernutrition Dominant

@@ -1,0 +1,5 @@
+priority_tier,district_count,share_pct,avg_women_literacy,avg_institutional_births,avg_child_anaemia,avg_women_anaemia,avg_child_stunting,avg_sanitation
+Critical Priority (60+),26,3.68,57.83,65.88,71.12,63.67,45.73,55.79
+High Priority (45-59.9),202,28.61,67.82,81.23,70.46,60.6,39.9,63.65
+Moderate Priority (30-44.9),368,52.12,75.25,91.86,66.94,55.69,31.68,74.68
+Lower Need / Top Performing (<30),110,15.58,87.06,97.38,52.53,46.72,25.0,81.55

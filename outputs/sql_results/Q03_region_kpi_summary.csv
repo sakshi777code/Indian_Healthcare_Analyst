@@ -1,0 +1,8 @@
+region,states_uts,district_count,avg_women_literacy,avg_institutional_births,avg_anc_4plus,avg_fully_vaccinated,avg_child_anaemia,avg_women_anaemia,avg_child_stunting,avg_women_overweight,avg_women_high_bp,avg_caesarean_births,avg_priority_need_index
+East,4,112,65.31,83.94,51.9,80.82,68.17,66.2,37.47,16.99,18.49,17.53,46.48
+Central,4,166,69.58,86.02,51.45,75.49,67.67,53.14,36.72,18.32,20.05,12.93,44.39
+Northeast,8,103,80.49,76.74,47.03,67.58,56.58,49.27,32.39,19.16,21.23,15.37,44.3
+West,4,74,79.5,94.26,75.12,78.25,74.22,58.83,36.47,21.5,21.52,22.39,40.35
+North,8,123,76.92,93.67,65.48,80.91,70.16,58.83,28.58,28.3,21.25,24.5,37.79
+South,6,124,77.56,98.09,77.2,83.05,60.65,51.97,29.94,33.39,25.89,45.92,30.93
+Islands,2,4,88.67,98.65,81.28,75.53,38.65,45.98,25.43,36.88,27.65,23.2,23.46

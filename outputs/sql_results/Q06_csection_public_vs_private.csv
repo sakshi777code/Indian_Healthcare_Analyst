@@ -1,0 +1,37 @@
+state_ut,region,district_count,avg_overall_csection,avg_public_csection,avg_private_csection,private_minus_public_pp,districts_above_15pct_who,districts_above_30pct
+Telangana,South,31,61.62,47.9,80.64,32.74,31,30
+Tamil Nadu,South,32,46.04,37.31,64.35,27.04,32,29
+Andhra Pradesh,South,13,43.6,28.87,62.72,33.85,13,10
+Puducherry,South,4,41.15,33.75,48.9,15.15,4,3
+Kerala,South,14,40.64,38.06,43.08,5.02,14,11
+Jammu & Kashmir,North,20,39.53,40.67,76.58,35.9,20,15
+Goa,West,2,39.45,29.95,50.8,20.85,2,2
+Punjab,North,22,37.85,29.88,52.14,22.26,22,17
+Ladakh,North,2,37.55,39.25,,,2,2
+Karnataka,South,30,33.65,25.37,54.85,29.48,29,20
+West Bengal,East,20,32.15,22.57,83.33,60.76,19,9
+Chandigarh,North,1,31.3,30.4,44.3,13.9,1,1
+Lakshadweep,Islands,1,31.3,28.2,37.7,9.5,1,1
+Sikkim,Northeast,4,30.0,27.75,52.0,24.25,4,1
+Dadra and Nagar Haveli & Daman and Diu,West,3,26.33,19.9,44.8,24.9,3,1
+NCT of Delhi,North,11,23.98,18.02,43.97,25.95,11,0
+Maharashtra,West,36,23.94,17.79,37.46,19.67,33,11
+Tripura,Northeast,8,22.6,20.04,59.97,39.93,6,1
+Odisha,East,30,21.55,15.61,69.37,53.76,20,6
+Manipur,Northeast,9,20.97,19.64,48.84,29.19,4,3
+Haryana,North,22,20.66,12.8,35.21,22.41,17,2
+Andaman & Nicobar Islands,Islands,3,20.5,17.23,79.1,61.87,1,1
+Himachal Pradesh,North,12,19.92,17.3,47.74,30.44,9,1
+Gujarat,West,33,19.3,11.46,30.05,18.58,26,2
+Assam,Northeast,33,18.99,15.8,70.25,54.45,22,4
+Uttarakhand,Central,13,16.66,12.56,42.29,29.73,8,1
+Arunachal Pradesh,Northeast,20,14.28,16.34,28.8,12.46,10,0
+Uttar Pradesh,Central,75,13.23,6.27,40.4,34.13,28,2
+Chhattisgarh,Central,27,12.54,7.6,56.69,49.09,8,0
+Jharkhand,East,24,12.1,6.75,48.66,41.9,7,0
+Madhya Pradesh,Central,51,11.76,8.18,53.12,44.94,11,0
+Bihar,East,38,10.08,3.7,40.83,37.13,4,0
+Rajasthan,North,33,9.89,6.96,28.44,21.48,5,0
+Mizoram,Northeast,7,8.56,7.91,23.33,15.42,1,0
+Meghalaya,Northeast,11,6.23,7.58,37.15,29.57,0,0
+Nagaland,Northeast,11,4.83,7.89,25.13,17.24,0,0

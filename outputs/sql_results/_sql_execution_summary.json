@@ -1,0 +1,188 @@
+{
+  "database": "data/nfhs5_analytics.db",
+  "districts_loaded": 707,
+  "reliability_flags_loaded": 9199,
+  "queries_executed": 10,
+  "results": {
+    "Q01_dataset_audit_summary": {
+      "rows": 1,
+      "columns": [
+        "total_raw_rows",
+        "unique_metric_districts",
+        "flagged_duplicate_rows",
+        "total_states_uts",
+        "total_regions",
+        "total_households_surveyed",
+        "total_women_interviewed",
+        "total_men_interviewed",
+        "avg_district_completeness_pct",
+        "total_suppressed_cells",
+        "total_low_sample_cells"
+      ],
+      "output_csv": "outputs/sql_results/Q01_dataset_audit_summary.csv"
+    },
+    "Q02_state_kpi_summary": {
+      "rows": 36,
+      "columns": [
+        "state_ut",
+        "region",
+        "district_count",
+        "avg_women_literacy",
+        "avg_institutional_births",
+        "avg_anc_4plus",
+        "avg_ifa_100_days",
+        "avg_maternal_postnatal_care",
+        "avg_fully_vaccinated",
+        "avg_child_anaemia",
+        "avg_women_anaemia",
+        "avg_child_stunting",
+        "avg_child_wasting",
+        "avg_caesarean_births",
+        "avg_priority_need_index"
+      ],
+      "output_csv": "outputs/sql_results/Q02_state_kpi_summary.csv"
+    },
+    "Q03_region_kpi_summary": {
+      "rows": 7,
+      "columns": [
+        "region",
+        "states_uts",
+        "district_count",
+        "avg_women_literacy",
+        "avg_institutional_births",
+        "avg_anc_4plus",
+        "avg_fully_vaccinated",
+        "avg_child_anaemia",
+        "avg_women_anaemia",
+        "avg_child_stunting",
+        "avg_women_overweight",
+        "avg_women_high_bp",
+        "avg_caesarean_births",
+        "avg_priority_need_index"
+      ],
+      "output_csv": "outputs/sql_results/Q03_region_kpi_summary.csv"
+    },
+    "Q04_literacy_band_outcomes": {
+      "rows": 4,
+      "columns": [
+        "literacy_band",
+        "district_count",
+        "avg_women_literacy",
+        "avg_institutional_births",
+        "avg_anc_4plus",
+        "avg_child_marriage",
+        "avg_teenage_pregnancy",
+        "avg_child_stunting",
+        "avg_child_anaemia",
+        "avg_women_anaemia",
+        "avg_menstrual_hygiene",
+        "avg_priority_need_index"
+      ],
+      "output_csv": "outputs/sql_results/Q04_literacy_band_outcomes.csv"
+    },
+    "Q05_maternal_care_funnel_by_state": {
+      "rows": 36,
+      "columns": [
+        "state_ut",
+        "region",
+        "district_count",
+        "early_anc",
+        "anc_4plus",
+        "ifa_100_days",
+        "institutional_births",
+        "postnatal_care",
+        "drop_early_to_4plus_pp",
+        "drop_inst_to_postnatal_pp"
+      ],
+      "output_csv": "outputs/sql_results/Q05_maternal_care_funnel_by_state.csv"
+    },
+    "Q06_csection_public_vs_private": {
+      "rows": 36,
+      "columns": [
+        "state_ut",
+        "region",
+        "district_count",
+        "avg_overall_csection",
+        "avg_public_csection",
+        "avg_private_csection",
+        "private_minus_public_pp",
+        "districts_above_15pct_who",
+        "districts_above_30pct"
+      ],
+      "output_csv": "outputs/sql_results/Q06_csection_public_vs_private.csv"
+    },
+    "Q07_top_25_critical_priority_districts": {
+      "rows": 25,
+      "columns": [
+        "district",
+        "state_ut",
+        "region",
+        "priority_need_index",
+        "priority_tier",
+        "women_literacy",
+        "institutional_births",
+        "four_or_more_antenatal_visits",
+        "children_fully_vaccinated",
+        "child_anaemia",
+        "women_anaemia_all",
+        "child_stunting",
+        "improved_sanitation",
+        "data_completeness_pct"
+      ],
+      "output_csv": "outputs/sql_results/Q07_top_25_critical_priority_districts.csv"
+    },
+    "Q08_top_25_best_performing_districts": {
+      "rows": 25,
+      "columns": [
+        "district",
+        "state_ut",
+        "region",
+        "priority_need_index",
+        "priority_tier",
+        "women_literacy",
+        "institutional_births",
+        "four_or_more_antenatal_visits",
+        "children_fully_vaccinated",
+        "child_anaemia",
+        "women_anaemia_all",
+        "child_stunting",
+        "improved_sanitation",
+        "data_completeness_pct"
+      ],
+      "output_csv": "outputs/sql_results/Q08_top_25_best_performing_districts.csv"
+    },
+    "Q09_double_burden_states": {
+      "rows": 36,
+      "columns": [
+        "state_ut",
+        "region",
+        "district_count",
+        "avg_child_stunting",
+        "avg_child_anaemia",
+        "avg_women_underweight",
+        "avg_women_overweight",
+        "avg_women_high_bp",
+        "avg_men_high_bp",
+        "avg_women_high_sugar",
+        "avg_men_high_sugar",
+        "burden_profile"
+      ],
+      "output_csv": "outputs/sql_results/Q09_double_burden_states.csv"
+    },
+    "Q10_priority_tier_distribution": {
+      "rows": 4,
+      "columns": [
+        "priority_tier",
+        "district_count",
+        "share_pct",
+        "avg_women_literacy",
+        "avg_institutional_births",
+        "avg_child_anaemia",
+        "avg_women_anaemia",
+        "avg_child_stunting",
+        "avg_sanitation"
+      ],
+      "output_csv": "outputs/sql_results/Q10_priority_tier_distribution.csv"
+    }
+  }
+}

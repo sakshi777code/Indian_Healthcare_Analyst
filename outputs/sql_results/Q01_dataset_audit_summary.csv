@@ -1,0 +1,2 @@
+total_raw_rows,unique_metric_districts,flagged_duplicate_rows,total_states_uts,total_regions,total_households_surveyed,total_women_interviewed,total_men_interviewed,avg_district_completeness_pct,total_suppressed_cells,total_low_sample_cells
+707,706,1,36,7,636655,723982,101810,94.54,4132,5067
